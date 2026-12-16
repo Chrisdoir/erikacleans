@@ -88,6 +88,11 @@ p{margin:0 0 1.05em}
 .nav__tel{font-size:1.02rem;font-weight:700;letter-spacing:-.01em;color:var(--pink);display:flex;align-items:center;gap:.42rem}
 .nav__tel:hover{color:var(--plum)}
 @media(max-width:1400px){.nav__quote{display:none}}
+/* es: longer Spanish labels need a tighter nav */
+.nav__links{gap:clamp(.55rem,.95vw,.86rem)}
+.nav__links a{letter-spacing:.06em}
+.nav__quote{letter-spacing:.07em}
+@media(max-width:1500px){.nav__quote{display:none}}
 @media(max-width:1280px){.nav__links a{font-size:.72rem;letter-spacing:.06em}}
 @media(max-width:1180px){.nav__links{display:none}.nav__quote{display:inline-flex}}
 @media(max-width:620px){.nav__quote{display:none}}
@@ -458,7 +463,7 @@ a.cont__c:hover{background:rgba(251,227,240,.2)}
         "itemOffered": {
           "@type": "Service",
           "name": "Deep Cleaning",
-          "description": "Top-to-bottom detail clean including inside cabinets, vents and tracks."
+          "description": "Top-to-bottom detail clean of vents, fixtures, trim and interior windows."
         }
       },
       {
@@ -516,7 +521,6 @@ a.cont__c:hover{background:rgba(251,227,240,.2)}
       <a href="#about">Nosotros</a>
       <a href="#estimate">Cotizar</a>
       <a href="#podcast">Podcast</a>
-      <a href="#reviews">Reseñas</a>
       <a href="#contact">Contacto</a>
     </div>
     <div class="nav__acts">
@@ -570,11 +574,11 @@ a.cont__c:hover{background:rgba(251,227,240,.2)}
       <p class="lede">Residencial y comercial, una sola vez o de forma recurrente — cada trabajo se cotiza según su espacio y su rutina. Esto es exactamente lo que incluye, para que sepa por qué paga antes de empezar.</p>
     </div>
     <div class="svc">
-      <article class="svc__i rv" tabindex="0"><span class="svc__tag">Recurrente</span><h3>Limpieza Residencial</h3><p>Visitas semanales, quincenales, mensuales o de una sola vez para mantener la casa siempre en orden.</p><ul class="svc__l"><li>Cubiertas de cocina, fregaderos y frentes de electrodomésticos</li><li>Baños tallados de arriba a abajo</li><li>Pisos aspirados y trapeados</li><li>Sacudido, incluyendo zócalos y marcos de ventana</li><li>Basura afuera y camas tendidas si lo pide</li></ul></article>
-      <article class="svc__i rv" tabindex="0"><span class="svc__tag">Renovación total</span><h3>Limpieza Profunda</h3><p>La limpieza a detalle, de arriba a abajo, para espacios que llevan tiempo sin una.</p><ul class="svc__l"><li>Por dentro de gabinetes, cajones y clósets</li><li>Detrás y debajo de los electrodomésticos</li><li>Ventilas, ventiladores y lámparas</li><li>Marcos de puertas, apagadores y molduras</li><li>Ventanas por dentro y sus rieles</li></ul></article>
+      <article class="svc__i rv" tabindex="0"><span class="svc__tag">Recurrente</span><h3>Limpieza Residencial</h3><p>Visitas semanales, quincenales, mensuales o de una sola vez para mantener la casa siempre en orden.</p><ul class="svc__l"><li>Cubiertas de cocina, fregaderos y frentes de electrodomésticos</li><li>Baños tallados de arriba a abajo</li><li>Pisos aspirados y trapeados</li><li>Sacudido, incluyendo zócalos y marcos de ventana</li><li>Basura afuera &mdash; tender camas tiene costo extra</li></ul></article>
+      <article class="svc__i rv" tabindex="0"><span class="svc__tag">Renovación total</span><h3>Limpieza Profunda</h3><p>La limpieza a detalle, de arriba a abajo, para espacios que llevan tiempo sin una.</p><ul class="svc__l"><li>Detrás y debajo de electrodomésticos que se puedan mover</li><li>Ventilas, ventiladores y lámparas</li><li>Marcos de puertas, apagadores y molduras</li><li>Ventanas por dentro y sus rieles</li></ul></article>
       <article class="svc__i rv" tabindex="0"><span class="svc__tag">Cambio de inquilino</span><h3>Mudanza de Entrada / Salida</h3><p>Para inquilinos, propietarios y agentes que necesitan que el lugar pase la inspección.</p><ul class="svc__l"><li>Cada gabinete, cajón y clóset</li><li>Electrodomésticos por dentro y por fuera</li><li>Manchas en paredes</li><li>Accesorios y herrajes pulidos</li><li>Barrido de cochera y patio</li></ul></article>
-      <article class="svc__i rv" tabindex="0"><span class="svc__tag">Negocios</span><h3>Comercial y Oficinas</h3><p>Oficinas, salones, estudios y locales siempre presentables para cada cliente.</p><ul class="svc__l"><li>Baños desinfectados y resurtidos</li><li>Comedores y áreas comunes</li><li>Escritorios, vidrios y entradas</li><li>Basura y reciclaje atendidos</li><li>Servicio diario, semanal o mensual</li></ul></article>
-      <article class="svc__i rv" tabindex="0"><span class="svc__tag">Desinfección</span><h3>Servicio de Desinfección</h3><p>Desinfección enfocada en las superficies que de verdad se tocan, en casas y lugares de trabajo.</p><ul class="svc__l"><li>Manijas, barandales y apagadores</li><li>Escritorios compartidos, teléfonos y teclados</li><li>Accesorios de baños y comedores</li><li>Entradas de mucho tránsito</li><li>Como extra en cualquier limpieza, o por separado</li></ul></article>
+      <article class="svc__i rv" tabindex="0"><span class="svc__tag">Negocios</span><h3>Comercial y Oficinas</h3><p>Oficinas, salones, estudios y locales siempre presentables para cada cliente.</p><ul class="svc__l"><li>Baños desinfectados, resurtido opcional</li><li>Comedores y áreas comunes si lo pide</li><li>Escritorios, vidrios y entradas</li><li>Basura y reciclaje atendidos</li><li>Servicio diario, semanal o mensual</li></ul></article>
+      <article class="svc__i rv" tabindex="0"><span class="svc__tag">Desinfección</span><h3>Servicio de Desinfección</h3><p>Solo los puntos de contacto &mdash; las superficies que de verdad se tocan con la mano. No incluye pisos, cubiertas ni ventanas, por eso cuesta alrededor de la mitad de una limpieza normal.</p><ul class="svc__l"><li>Manijas, marcos de puerta, barandales y apagadores</li><li>Escritorios compartidos, mesas, teléfonos y teclados</li><li>Manijas de electrodomésticos y llaves de fregadero</li><li>Accesorios de baños y comedores</li><li>Entradas y salas de espera</li><li>Como extra en cualquier limpieza, o por separado</li></ul></article>
       <article class="svc__i rv" tabindex="0"><span class="svc__tag">Obra y rentas</span><h3>Construcción y Rentas</h3><p>Limpieza del polvo fino después de una remodelación, y cambios listos para huéspedes en rentas cortas.</p><ul class="svc__l"><li>Retiro de polvo fino, de pared a pared</li><li>Retiro de etiquetas, adhesivo y salpicaduras de pintura</li><li>Ropa de cama cambiada y camas tendidas</li><li>Resurtido completo según su lista</li><li>Cambios el mismo día</li></ul></article>
     </div>
   </div>
